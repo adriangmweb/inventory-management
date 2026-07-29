@@ -7,6 +7,7 @@ export default {
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
     restocking: 'Restocking',
+    reports: 'Reports',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -239,6 +240,42 @@ export default {
     orderError: 'Failed to submit order',
     noItemsFunded: 'Increase your budget to fund at least one item',
     viewInOrders: 'View in Orders'
+  },
+
+  // Reports
+  reports: {
+    title: 'Performance Reports',
+    description: 'View quarterly performance metrics and monthly trends',
+    noData: 'No data available for selected filters',
+    quarterlyPerformance: {
+      title: 'Quarterly Performance',
+      table: {
+        quarter: 'Quarter',
+        totalOrders: 'Total Orders',
+        totalRevenue: 'Total Revenue',
+        avgOrderValue: 'Avg Order Value',
+        fulfillmentRate: 'Fulfillment Rate'
+      }
+    },
+    monthlyRevenueTrend: {
+      title: 'Monthly Revenue Trend'
+    },
+    monthOverMonth: {
+      title: 'Month-over-Month Analysis',
+      table: {
+        month: 'Month',
+        orders: 'Orders',
+        revenue: 'Revenue',
+        change: 'Change',
+        growthRate: 'Growth Rate'
+      }
+    },
+    summary: {
+      totalRevenueYTD: 'Total Revenue (YTD)',
+      avgMonthlyRevenue: 'Avg Monthly Revenue',
+      totalOrdersYTD: 'Total Orders (YTD)',
+      bestQuarter: 'Best Performing Quarter'
+    }
   },
 
   // Filters
